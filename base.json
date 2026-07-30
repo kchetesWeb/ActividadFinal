@@ -1,0 +1,23 @@
+{
+    "libros": [
+        {
+            "nombre":"El principito",
+            "autor":"Valentin",
+            "editorial":"Metropolitana estudios"
+        }
+    ],
+    "conciertos": [
+        {
+            "nombre":"Mayhem Ball",
+            "año":"2025-2026",
+            "artista":"Lady Gaga"
+        }
+    ],
+    "celular": [
+        {
+            "marca":"IPhone 14",
+            "fecha":"16 de septiembre de 2022",
+            "precio":"$11,299 MXN"
+        }
+    ]
+}
